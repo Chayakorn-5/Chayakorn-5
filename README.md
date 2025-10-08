@@ -9,7 +9,7 @@
 <p align="left">
 <a href="https://fb.com/chayakorn nakub" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="chayakorn nakub" height="30" width="40" /></a>
 <a href="https://instagram.com/just.let_me_cook" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="just.let_me_cook" height="30" width="40" /></a>
-<a href="https://discord.gg/kingofsalt_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="kingofsalt_" height="30" width="40" /></a>
+<a href="https://discord.gg/kingofsalt_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="389022181075451904" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
